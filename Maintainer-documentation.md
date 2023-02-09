@@ -1,1 +1,6 @@
-These are a collection of notes to help maintainers perform regular maintenance activities. They may at times be like "notes to self", but are nevertheless intended to allow new maintainers to take over responsibilities. We will strive to make this complete so that if all current maintainers perish in a stampede at a Taylor Swift concert (or we just ["run from it all"](https://www.youtube.com/watch?v=flv8AEWrRMI)), others will be able to step up and maintain `python-graphblas` competently.
+These are a collection of notes to help maintainers perform regular maintenance activities.
+
+They may at times be like "notes to self", but are nevertheless intended to allow new maintainers to take over responsibilities. We will strive to make this documentation complete so that if all current maintainers perish in a stampede at a Taylor Swift concert (or we just ["run from it all"](https://www.youtube.com/watch?v=flv8AEWrRMI)), others will be able to step up and maintain `python-graphblas` competently.
+
+- **[[Active deprecations]]**
+  - Tell everyone exactly when all active deprecations may be removed.
