@@ -1,8 +1,5 @@
 Our current deprecation policy is to remove deprecations after 8 months.
 
-- `gb.io.from_scipy_sparse_matrix` and `gb.io.to_scipy_sparse_matrix`
-  - Deprecated on 2022-06-23
-  - Remove after 2023-02-23
 - `gb.io.draw`
   - Deprecated on 2022-09-19
   - Remove after 2023-05-19
@@ -13,4 +10,5 @@ Our current deprecation policy is to remove deprecations after 8 months.
   - Deprecated on 2023-01-25
   - Remove after 2023-09-25
 - `gb.io.from_numpy` and `gb.io.to_numpy`
-  - Pending
+  - Deprecated on 2023-02-27
+  - Remove after 2023-10-27
