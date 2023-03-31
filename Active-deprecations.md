@@ -12,3 +12,6 @@ Our current deprecation policy is to remove deprecations after 8 months.
 - `gb.io.from_numpy` and `gb.io.to_numpy`
   - Deprecated on 2023-02-27
   - Remove after 2023-10-27
+- `gb.core.agg`
+  - Deprecated on 2023-03-31
+  - Remove after 2023-11-30
