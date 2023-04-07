@@ -4,3 +4,5 @@ They may at times be like "notes to self", but are nevertheless intended to allo
 
 - **[[Active deprecations]]**
   - Tell everyone exactly when all active deprecations may be removed.
+- **[[Support new Python version]]**
+  - Step-by-step guide for how to add support for a new Python version
