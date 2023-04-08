@@ -29,6 +29,7 @@ versions of dependencies give any difficulty, consider removing support for them
 - Determine which versions of numpy, scipy, pandas, and awkward support this Python version and randomly choose from them in "Update env" step.
   - This can be done by looking at wheels on PyPI and/or download files on anaconda.org to see which Python versions have builds.
 - If necessary, handle other dependency versions that cause issues during testing (hopefully unlikely)
+- When numba is supported, update the `if` check under "Update env" that checks Python version and randomly chooses to not install numba.
 
 ### Wrap it up
 Then test the changes in a PR and viola! That's it!
@@ -36,3 +37,8 @@ Then test the changes in a PR and viola! That's it!
 As a sanity check, I would recommend searching for the previous and new Python versions to make sure the new version has been added everywhere appropriate:
 - `$ git grep 3\.11`
 - `$ git grep py311`
+
+Update Python version in `binder/environment.yml` and `docs/env.yml` whenever.
+
+Finally, be aware of any other changes in Python that may impact `python-graphblas`
+and whether some features can be enabled in old Python versions via `from __future__ import whatever`.
