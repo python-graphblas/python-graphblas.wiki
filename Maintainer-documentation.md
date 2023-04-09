@@ -12,3 +12,5 @@ New contributors are also encouraged to volunteer for maintenance activities. Mo
   - Step-by-step guide for how to add support for a new Python version
 - **[[Drop support of old Python version]]**
   - Step-by-step guide for how to remove support for an old Python version
+- **[[Managing dependency versions]]**
+  - How we manage versions of our dependencies (testing in CI, etc.)
