@@ -55,6 +55,9 @@ Not all releases need to have major new features. Valid reasons:
         - Typically, only version number and sha256 hash values need changed
         - Add `@conda-forge-admin, please rerender` comment to PR to rerender
 
+It is also good practice to run `./scripts/check_versions.sh` to see if there are any
+new versions of dependencies that we ought to support.
+
 Release notes are for people (users, contributors, maintainers, etc), and we manually
 write release notes to summarize what people ought to know. Typically, all PRs are in
 release notes, and a single PR may appear multiple times if it did multiple things.
