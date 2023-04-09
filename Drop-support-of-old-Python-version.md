@@ -1,6 +1,12 @@
 For the most part, dropping support of old Python versions is the opposite of [[support new Python version]],
 but with a few more checks.
 
+[As per our policy](https://python-graphblas.readthedocs.io/en/stable/getting_started/faq.html#what-is-the-version-support-policy),
+we aim to support Python versions for at least 42 months (or 36 months if it's troublesome for some reason).
+In practice, we can probably support versions of Python for longer, b/c it does not cost us any extra CI time (b/c we choose versions randomly).
+If supporting an extra-old version of Python ever becomes a nuisance, or if we want new features available in the next Python version,
+then by all means drop support for it! It may also be interesting to look at download data to see usage of different versions.
+
 ## `pyproject.toml`
 - Remove `"py3x"` from `[tool.black.target-version]`
 - Remove `"Programming Language :: Python :: 3.x",` from `[project.classifiers]`
