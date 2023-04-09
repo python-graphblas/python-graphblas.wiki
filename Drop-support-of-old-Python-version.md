@@ -28,6 +28,7 @@ Update versions under `python-version:` in e.g. CI scripts. Find them:
 As a sanity check, perform a search to see if there are any lingering items (you can also start with this step!)
 - `$ git grep 3\.8`
 - `$ git grep py38`
+- `$ git grep MAINT`
 
 Update Python version in `binder/environment.yml` and `docs/env.yml` whenever.
 
