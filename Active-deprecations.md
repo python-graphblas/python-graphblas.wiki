@@ -24,7 +24,7 @@ Also, be sure to include new (and removed) deprecations in release notes.
 Active deprecations:
 - `from_values` and `to_values`
   - Deprecated on 2022-11-16
-  - Remove after 2023-07-16
+  - Remove after 2023-09-01
 - `gb.binary.firsti` and other SuiteSparse-specific operators
   - Deprecated on 2023-01-25
   - Remove after 2023-09-25
