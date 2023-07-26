@@ -22,9 +22,6 @@ Be sure to check notebooks and documentation for deprecated usage and update as 
 Also, be sure to include new (and removed) deprecations in release notes.
 
 Active deprecations:
-- `gb.io.draw`
-  - Deprecated on 2022-09-19
-  - Remove after 2023-05-19
 - `from_values` and `to_values`
   - Deprecated on 2022-11-16
   - Remove after 2023-07-16
