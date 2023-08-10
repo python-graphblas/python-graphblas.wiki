@@ -12,8 +12,8 @@ then by all means drop support for it! It may also be interesting to look at dow
 - Remove `"Programming Language :: Python :: 3.x",` from `[project.classifiers]`
 - Remove unnecessary warning filters in `[tool.pytest.ini_options.filterwarnings]`
 - Update `[tool.ruff.target-version]` to next version, such as `"py39"`
-- Update minimum dependency versions to match what we test
-    - Removing support of a Python version is a natural time to remove supported versions of dependencies,
+- Update minimum dependency versions in `pyproject.toml` (`dependencies` and `optional-dependencies`) to match what we test
+    - (Optional) Also, removing support of a Python version is a natural time to remove supported versions of dependencies,
       which we may support for much longer than 24 months if it's trivial to do so.
 
 ## `.github/workflows/imports.yml`
